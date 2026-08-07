@@ -1,0 +1,42 @@
+[
+    {
+        "name": "سارا",
+        "business": "خدمات",
+        "challenge": "دیده شدن",
+        "score": 85,
+        "contact": "@minaab",
+        "status": "در حال مذاکره"
+    },
+    {
+        "name": "علی",
+        "business": "خدمات",
+        "challenge": "اعتمادسازی",
+        "score": 80,
+        "contact": "@ali_shop",
+        "status": "جدید"
+    },
+    {
+        "name": "نگار",
+        "business": "فروشگاه",
+        "challenge": "مشتری",
+        "score": 90,
+        "contact": "@negar.store",
+        "status": "تبدیل شده"
+    },
+    {
+        "name": "رها",
+        "business": "آموزش",
+        "challenge": "دیده شدن",
+        "score": 85,
+        "contact": "@raha.edu",
+        "status": "جدید"
+    },
+    {
+        "name": "ترانه",
+        "business": "تازه شروع کردم",
+        "challenge": "اعتمادسازی",
+        "score": 60,
+        "contact": "@taraneh",
+        "status": "از دست رفته"
+    }
+]
